@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Idade",
+  "description": "Uma aplicação simples e elegante para calcular a idade de um utilizador em 2026 a partir do seu ano de nascimento (entre 1922 e 2021).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
